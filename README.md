@@ -1,17 +1,18 @@
-```
-# Hello, I'm Ilsa Tariq Want!
+# 👋Hello, I'm Ilsa Tariq Want!
 
 ## About Me
-I'm a Software Engineering Student based in Kuala Lumpur, Malaysia. I specialize in Mobile app development and UI/UX design. When I'm not coding, you might find me creating art and hanging out with my friends.
+I'm a **Software Engineering Student** based in Kuala Lumpur, Malaysia. I specialize in **Mobile App Development** and **UI/UX Design**. When I'm not coding, you might find me creating art and hanging out with my friends.
+
+---
 
 ## 🚀 Featured Projects  
 
 ### 🌾 Smart Farming Mobile Application  
-**Tech Stack:** Java, Android Studio   
+**Tech Stack:** Java, Android Studio  
 - Developed a smart farming mobile application addressing **SDG 2: Zero Hunger**, designed to assist farmers.  
 - Integrated modules: **Weather Updates**, **Soil Health Analysis**, **Pest Detection**, **AI Chatbot**, and **Community Interaction**.  
 - Implemented an AI-powered chatbot using **JAM AI** and **Retrofit** to provide personalized planting advice based on environmental conditions.  
-🔗 [View Repository]([link_to_repository](https://github.com/Mohammed-AlSharafi/FarmerPal.git))
+🔗 [View Repository](https://github.com/Mohammed-AlSharafi/FarmerPal.git)
 
 ---
 
@@ -19,7 +20,7 @@ I'm a Software Engineering Student based in Kuala Lumpur, Malaysia. I specialize
 **Tech Stack:** Java  
 - Designed and developed a **turn-based Pokémon-style battle game** in Java featuring battle mechanics, character stats, and evolution logic.  
 - Applied OOP principles like **inheritance**, **encapsulation**, and **polymorphism** to model creatures, moves, and battle systems.  
-🔗 [View Repository]([link_to_repository](https://github.com/ferrxuS/Pokemon_KantoAdventure.git))
+🔗 [View Repository](https://github.com/ferrxuS/Pokemon_KantoAdventure.git)
 
 ---
 
@@ -27,7 +28,9 @@ I'm a Software Engineering Student based in Kuala Lumpur, Malaysia. I specialize
 **Tech Stack:** Python, Streamlit, Pandas, Plotly  
 - Built an interactive **MemeCoin Dashboard** using Python and Streamlit for real-time memecoin data and sentiment analysis.  
 - Integrated dynamic visualizations with **Plotly** to display **price trends**, **trading volume**, and **market depth**.  
-🔗 [View Repository](link_to_repository)
+🔗 [View Repository](https://github.com/yourusername/memecoin-dashboard)
+
+---
 
 ## 👩‍💻 Skills
 ![Java](https://img.shields.io/badge/-Java-orange?style=flat-square&logo=java&logoColor=white)
@@ -38,9 +41,10 @@ I'm a Software Engineering Student based in Kuala Lumpur, Malaysia. I specialize
 ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
+---
 
-## Contact Me
-- Connect with me on [LinkedIn]([your_linkedin_profile](https://www.linkedin.com/in/ilsa-want/))
-- Send me an [email](mailto:ilsatariqwant@gmail.com)
+## 📬 Contact Me
+- Connect with me on [LinkedIn](https://www.linkedin.com/in/ilsa-want/)
+- Send me an [Email](mailto:ilsatariqwant@gmail.com)
 
 
